@@ -16,7 +16,31 @@ No frameworks, libraries, backend, or database are used.
 
 ## 📁 Project Structure
 
----
+```
+game-developer-internship-assignment/
+├── color-match-game/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── alphabet-order-game/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── number-counting-game/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── memory-card-game/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+└── README.md
+```
+
 
 ## 🎨 Game 1: Color Match Game
 
