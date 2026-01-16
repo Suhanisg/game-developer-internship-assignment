@@ -1,0 +1,97 @@
+body {
+    font-family: 'Comic Sans MS', Arial, sans-serif;
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body {
+    background:
+            radial-gradient(circle at 20% 30%, rgba(255,255,255,0.8) 8px, transparent 9px),
+            radial-gradient(circle at 70% 60%, rgba(255,255,255,0.8) 6px, transparent 7px),
+            radial-gradient(circle at 40% 80%, rgba(255,255,255,0.8) 10px, transparent 11px),
+            linear-gradient(135deg, #667eea, #764ba2);
+    background-size: 100px 100px;
+}
+
+
+.game-container {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.subtitle {
+    color: #555;
+}
+
+#objects {
+    font-size: 32px;
+    margin: 20px 0;
+}
+
+#numbers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+#numbers button {
+    padding: 15px;
+    font-size: 20px;
+    border-radius: 12px;
+    border: none;
+    background: #6c63ff;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+#numbers button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+#numbers button:active {
+    transform: scale(0.95);
+}
+
+#numbers button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+#message {
+    min-height: 24px;
+    font-size: 18px;
+}
+
+.score {
+    font-size: 18px;
+}
+
+.controls button {
+    padding: 12px 18px;
+    margin: 8px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.controls button:first-child {
+    background: #4caf50;
+    color: white;
+}
+
+.controls button:last-child {
+    background: #ff6b6b;
+    color: white;
+}
